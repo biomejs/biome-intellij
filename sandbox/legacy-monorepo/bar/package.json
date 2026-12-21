@@ -3,7 +3,7 @@
 	"private": true,
 	"packageManager": "pnpm@12.29.0",
 	"devDependencies": {
-		"@biomejs/biome": "2.6.10"
+		"@biomejs/biome": "2.6.11"
 	},
 	"scripts": {
 		"check": "biome check"
